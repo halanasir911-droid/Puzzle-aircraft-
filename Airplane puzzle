@@ -1,0 +1,35 @@
+index.html
+body
+text-align: center; font-family: Arial;
+#puzzle {
+width: 450px; height: 300px;
+margin: 20px auto;
+display: grid;
+grid- template-columns:
+repeat (3, 1fr):
+grid-template-rows: repeat(3,1fr):
+border: 3px solid black;
+｝
+tile {
+border: 1px solid white;
+cursor: pointer: background-size: 450px 300px;
+
+const puzzle =
+document. getElementById("puzzle");
+for (let i=0;1<9;1++){
+const tile =
+document. createElement ("div"): tile.classList. add("tile");
+let row = Math. floor (1/3);
+let col = 1%3;
+tile.style.backgroundImage =
+"uri(' airplane. jpg' )";
+tile.style.backgroundPosition =
+• ${-col*150}px $f-row*100}px* ;
+puzzle. appendChild(tile);
+function shufflePuzzle(f
+const tiles =
+Array. from(puzzle.children);
+for (let i=tiles.length-1; i>0;i--){
+const j=
+Math. floor (Math. random()*(1+1));
+puzzle.appendChild(tiles [jl):
